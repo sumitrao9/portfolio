@@ -1,0 +1,4 @@
+
+# Python virtualenv (local only)
+.venv/
+venv/
