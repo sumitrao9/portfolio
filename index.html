@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sumit Yadav — Python engineer, agent infrastructure</title>
+<meta name="description" content="Six products, twelve repositories. MCP tooling, invoicing systems, commerce, and CI security — built and tested in the open." />
+<meta name="color-scheme" content="dark light" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="site-header">
+  <a class="mark" href="#top" aria-label="Sumit Yadav, home">
+    <span class="mark-glyph" aria-hidden="true">SY</span>
+    <span class="mark-text">Sumit Yadav</span>
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#method">Method</a>
+    <a href="#stack">Stack</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="theme" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+    <span class="theme-dot" aria-hidden="true"></span>
+    <span class="theme-label">Dark</span>
+  </button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">Python engineer · agent infrastructure · MCP tooling</p>
+    <h1>Software that agents<br />and people can <em>rely on</em>.</h1>
+    <p class="lede">
+      I build the unglamorous half of AI tooling: protocol servers that behave, money that
+      reconciles to the cent, and CI checks that refuse to guess. Six products, twelve
+      repositories — each with its tests in the same place as its claims.
+    </p>
+    <div class="hero-actions">
+      <a class="btn" href="#work">See the six products</a>
+      <a class="btn btn-ghost" href="https://github.com/sumitrao9" rel="noopener">GitHub ↗</a>
+    </div>
+    <dl class="hero-facts">
+      <div><dt>Verified test runs</dt><dd>2,214</dd></div>
+      <div><dt>Repositories</dt><dd>12 → 6</dd></div>
+      <div><dt>Location</dt><dd>Gurgaon, IST</dd></div>
+    </dl>
+  </section>
+
+  <section id="work" class="section" aria-labelledby="work-title">
+    <div class="section-head">
+      <h2 id="work-title">The six products</h2>
+      <p>Each pairs two repositories so the whole is stronger than either half.</p>
+    </div>
+
+    <ol class="projects">
+      <li class="project reveal">
+        <div class="project-index" aria-hidden="true">01</div>
+        <div class="project-body">
+          <h3>Agent Infrastructure</h3>
+          <p class="project-pair">hound · crewAI</p>
+          <p>
+            Browser automation that agents can actually call: seven focused MCP tools instead
+            of fifty, an adaptive token budget, semantic diffs that describe intent, and
+            selectors that repair themselves when a page changes. Crew orchestration consumes
+            those tools as ordinary capabilities.
+          </p>
+          <ul class="facts">
+            <li>Python, MCP, Playwright, SQLite</li>
+            <li>In active development — no benchmark claimed</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/sumitrao9/hound" rel="noopener">hound ↗</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="project reveal">
+        <div class="project-index" aria-hidden="true">02</div>
+        <div class="project-body">
+          <h3>MCP Platform</h3>
+          <p class="project-pair">python-sdk · zlibrary-mcp</p>
+          <p>
+            A protocol implementation plus a reference server that has to survive real use:
+            retrieval, acquisition receipts, circuit breakers and a Python bridge. The server
+            is the SDK's proof, not its demo.
+          </p>
+          <ul class="facts">
+            <li><strong>2,179 tests passing</strong> · 129 suites · 93.8% statement coverage</li>
+            <li>TypeScript, Python, Jest, uv</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/sumitrao9/zlibrary-mcp" rel="noopener">zlibrary-mcp ↗</a>
+            <a href="https://github.com/sumitrao9/python-sdk" rel="noopener">python-sdk ↗</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="project reveal">
+        <div class="project-index" aria-hidden="true">03</div>
+        <div class="project-body">
+          <h3>Business Operations</h3>
+          <p class="project-pair">clientflow · agency-os</p>
+          <p>
+            Billing that cannot drift: totals derived from line items, money as
+            <code>Decimal</code> quantized half-up, invoice numbers allocated per account under
+            a row lock, and payments that refuse to exceed the balance. Agency OS is the front
+            office that creates those clients.
+          </p>
+          <ul class="facts">
+            <li><strong>20 tests</strong> · Django 5, DRF, Python 3.12</li>
+            <li>Tenant isolation tested from both directions</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/sumitrao9/clientflow" rel="noopener">clientflow ↗</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="project reveal">
+        <div class="project-index" aria-hidden="true">04</div>
+        <div class="project-body">
+          <h3>Desktop Workbench</h3>
+          <p class="project-pair">Arix · job-hunter-os</p>
+          <p>
+            Local-first desktop software: an Electron workbench with typed IPC and an
+            automation console, applied to job hunting with a hard human-in-the-loop gate —
+            nothing is submitted without approval.
+          </p>
+          <ul class="facts">
+            <li>Electron, React, TypeScript, SQLite</li>
+            <li>Data stays on the machine by default</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/sumitrao9/Arix" rel="noopener">Arix ↗</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="project reveal">
+        <div class="project-index" aria-hidden="true">05</div>
+        <div class="project-body">
+          <h3>Commerce &amp; Brand</h3>
+          <p class="project-pair">clothing-store · portfolio</p>
+          <p>
+            A storefront that behaves like a shop: catalog, cart, wishlist, checkout, orders and
+            an admin surface over 22 Prisma models — and this page, built with the same design
+            language so the brand and the product match.
+          </p>
+          <ul class="facts">
+            <li><strong>30+ routes</strong> · typecheck, lint and production build all clean</li>
+            <li>Next.js 14, Prisma, PostgreSQL, Stripe</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/sumitrao9/clothing-store" rel="noopener">clothing-store ↗</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="project reveal">
+        <div class="project-index" aria-hidden="true">06</div>
+        <div class="project-body">
+          <h3>Trust &amp; Tooling</h3>
+          <p class="project-pair">steadyci · adblock-system</p>
+          <p>
+            Hardening at two layers. SteadyCI scans GitHub Actions for unpinned dependencies,
+            <code>pull_request_target</code> abuse and script injection, and emits SARIF
+            alongside verified pin fixes; adblock-system maintains the network side.
+          </p>
+          <ul class="facts">
+            <li><strong>15 tests</strong> · ruff clean · self-scan 100/100</li>
+            <li>Every suggested SHA resolved from the GitHub API, never invented</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/sumitrao9/steadyci" rel="noopener">steadyci ↗</a>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="method" class="section section-alt" aria-labelledby="method-title">
+    <div class="section-head">
+      <h2 id="method-title">How I work</h2>
+      <p>Four habits that show up in every repository above.</p>
+    </div>
+    <div class="method-grid">
+      <article class="method reveal">
+        <h3>Invariants live in the domain</h3>
+        <p>
+          Payment rules, numbering and permissions sit in the model and service layer, so the
+          admin, the API and the tests cannot disagree about them.
+        </p>
+      </article>
+      <article class="method reveal">
+        <h3>Fail closed</h3>
+        <p>
+          The release checker refuses to certify a build from a dirty checkout. A scanner that
+          cannot verify a pin says nothing rather than guessing one.
+        </p>
+      </article>
+      <article class="method reveal">
+        <h3>Evidence over adjectives</h3>
+        <p>
+          Every number on this page came from a command that ran. Where there is no benchmark,
+          the page says so instead of inventing a percentage.
+        </p>
+      </article>
+      <article class="method reveal">
+        <h3>Fix the harness too</h3>
+        <p>
+          Flaky tests are defects. A fixture that only works on Linux, or a five-second budget
+          for a cold interpreter start, gets repaired rather than retried.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section id="stack" class="section" aria-labelledby="stack-title">
+    <div class="section-head">
+      <h2 id="stack-title">Stack</h2>
+      <p>Chosen per problem, not per fashion.</p>
+    </div>
+    <div class="stack">
+      <div class="stack-group reveal">
+        <h3>Languages</h3>
+        <p>Python · TypeScript · SQL · Shell</p>
+      </div>
+      <div class="stack-group reveal">
+        <h3>Backend</h3>
+        <p>Django · DRF · FastAPI · SQLAlchemy · SQLite · PostgreSQL</p>
+      </div>
+      <div class="stack-group reveal">
+        <h3>Frontend &amp; desktop</h3>
+        <p>React · Next.js · Vite · Tailwind · Electron · Drizzle</p>
+      </div>
+      <div class="stack-group reveal">
+        <h3>Protocols &amp; automation</h3>
+        <p>MCP · Playwright · WebSockets · Stripe · n8n</p>
+      </div>
+      <div class="stack-group reveal">
+        <h3>Quality</h3>
+        <p>pytest · Jest · Vitest · ruff · tsc · Coverage gates</p>
+      </div>
+      <div class="stack-group reveal">
+        <h3>Ops</h3>
+        <p>Docker · GitHub Actions · SARIF · uv</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section section-contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Open to remote contract or internship</h2>
+    <p class="lede">
+      15–20 hours a week, async-first, comfortable working with US/EU timezones.
+      Happy to walk through any repository above — including the parts that are still rough.
+    </p>
+    <div class="hero-actions">
+      <a class="btn" href="mailto:sumitrao9991@gmail.com">sumitrao9991@gmail.com</a>
+      <a class="btn btn-ghost" href="https://github.com/sumitrao9" rel="noopener">github.com/sumitrao9 ↗</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Built by Sumit Yadav. No analytics, no trackers, no external fonts.</p>
+  <p class="muted">Last verification run: 7 December 2026.</p>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
