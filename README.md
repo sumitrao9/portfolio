@@ -182,3 +182,24 @@ Python, Django, DRF, FastAPI, REST API, JWT, MCP, Playwright, Selenium, Token Op
 
 *Built by [Sumit Yadav](https://github.com/sumitrao9). Authorized/ethical use only.*
 
+---
+
+## Product Integration: Commerce & Security Suite
+
+**Portfolio** is the **showcase site** in the Commerce & Security Suite (4 repos):
+
+| Repo | Role |
+|---|---|
+| `clothing-store` | Product: Next.js 14 storefront, Prisma/Postgres, Stripe, admin |
+| **portfolio** (this) | Showcase: six case studies, design tokens, live demos |
+| `steadyci` | Product: Actions scanner, SARIF, baseline, verified SHA fixes |
+| `adblock-system` | Utility: hosts/AdGuard list builder, 357k domains |
+
+**Integration surface:**
+- Shared design tokens (colour, type, spacing) between store and portfolio
+- Portfolio links each case study to live demo and repo
+- One `security` README covering supply chain (SteadyCI) and network (adblock)
+- SteadyCI emits same reason codes the adblock pipeline logs
+
+**Compatible versions:** `portfolio@f466b44` (static site built, served on 4173, HTTP 200)
+
