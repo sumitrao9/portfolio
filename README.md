@@ -4,7 +4,7 @@
 
 📍 Gurgaon, India (IST, UTC+5:30)  
 📧 sumitrao9991@gmail.com  |  📱 +91 8569901583  
-🔗 [github.com/sumitrao9](https://github.com/sumitrao9)  |  [linkedin.com/in/sumit-yadav-97871532b](https://linkedin.com/in/sumit-yadav-97871532b)
+🔗 [github.com/sumitrao9](https://github.com/sumitrao9)  |  [linkedin.com/in/sumit-yadav-97871532b](https://www.linkedin.com/in/sumit-yadav-97871532b/)
 
 ---
 
@@ -14,7 +14,7 @@ Python Engineer | AI Agent Infrastructure | MCP Tooling | Django/DRF | FastAPI |
 
 Gurgaon, India (IST, UTC+5:30)  ·  +91 8569901583  ·  sumitrao9991@gmail.com
 
-github.com/sumitrao9  ·  linkedin.com/in/sumit-yadav-97871532b
+github.com/sumitrao9  ·  linkedin.com/in/sumit-yadav-97871532b/
 
 Open to remote contract or internship — 15–20 hrs/week, async-first, comfortable working async with US/EU clients.
 
